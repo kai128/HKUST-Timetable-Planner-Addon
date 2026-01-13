@@ -4,9 +4,18 @@
   "version": "0.5",
   "description": "Extends the timetable availability",
   "action": {
-    "default_icon": "icon128.png"
+    "default_icon": "icon128.png",
+    "default_popup": "popup.html"
   },
-  "permissions": [],
+  "permissions": [
+    "https://w5.ab.ust.hk/*"
+  ],
+  "host_permissions": [
+    "https://w5.ab.ust.hk/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
   "content_scripts": [
     {
       "matches": [
