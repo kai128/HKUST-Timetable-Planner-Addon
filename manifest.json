@@ -8,7 +8,9 @@
     "default_popup": "popup.html"
   },
   "permissions": [
-    "https://w5.ab.ust.hk/*"
+    "https://w5.ab.ust.hk/*",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess"
   ],
   "host_permissions": [
     "https://w5.ab.ust.hk/*"
