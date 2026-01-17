@@ -7,17 +7,7 @@
     "default_icon": "icon128.png",
     "default_popup": "popup.html"
   },
-  "permissions": [
-    "https://w5.ab.ust.hk/*",
-    "declarativeNetRequest",
-    "declarativeNetRequestWithHostAccess"
-  ],
-  "host_permissions": [
-    "https://w5.ab.ust.hk/*"
-  ],
-  "background": {
-    "service_worker": "background.js"
-  },
+  "permissions": [],
   "content_scripts": [
     {
       "matches": [
